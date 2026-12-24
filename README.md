@@ -18,7 +18,18 @@ No soldering, no ESP, the Tigo system keeps working normally (the converter only
 *What you get in Home Assistant – real entities and values from my installation.*
 
 ## Wiring
-Connect the converter **in parallel** to the RS485 lines going from the CCA to the TAP (gateway):
+![Wiring schematic](docs/wiring.png)
+
+<p>
+<img src="docs/cca-photo.jpg" width="330" alt="Tigo CCA with the UTP cable to the TAP">
+<img src="docs/usr-dr134.png" width="330" alt="USR-DR134 (illustration)">
+</p>
+
+*Left: my Tigo CCA on the DIN rail under the 12 V supply – the UTP cable to the TAP goes into the GATEWAY terminal,
+the converter is connected to the same A / B / GND. Right: USR-DR134 (illustration).*
+
+Connect the converter **in parallel** to the RS485 lines going from the CCA to the TAP (gateway) – don't cut the
+TAP line, the CCA must keep working:
 
 | USR-DR134 | Tigo CCA "Gateway" terminal |
 |---|---|
@@ -26,7 +37,7 @@ Connect the converter **in parallel** to the RS485 lines going from the CCA to t
 | B (−) | B |
 | GND | GND (recommended) |
 
-Power the converter from its own 12/24 V DC supply. Ethernet to your LAN.
+Power the converter from 5–24 V DC – e.g. the same 12 V supply as the CCA, or its own adapter. Ethernet to your LAN.
 
 ## Converter settings (USR web UI)
 | Setting | Value |
