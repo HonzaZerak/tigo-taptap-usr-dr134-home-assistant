@@ -107,7 +107,7 @@ others report (a typical sign of a shaded, dirty or failing panel / optimizer).
 * [samsung-washer-ww90ta-esphome](https://github.com/HonzaZerak/samsung-washer-ww90ta-esphome) – Samsung WW90TA washer – panel line sniffer
 * [aeg-dryer-macs-esphome](https://github.com/HonzaZerak/aeg-dryer-macs-esphome) – AEG/Electrolux condenser dryer – MACS bus
 * [acer-projector-rs232-esphome](https://github.com/HonzaZerak/acer-projector-rs232-esphome) – Acer projector – RS232 control & lamp hours
-* [opentherm-boiler-esphome](https://github.com/HonzaZerak/opentherm-boiler-esphome) – OpenTherm gas boiler control (DIYLESS shield)
+* [viessmann-vitodens-opentherm-esphome](https://github.com/HonzaZerak/viessmann-vitodens-opentherm-esphome) – Viessmann Vitodens 111-W boiler – OpenTherm control (DIYLESS shield)
 * [gas-meter-pulse-counter-esphome](https://github.com/HonzaZerak/gas-meter-pulse-counter-esphome) – Gas meter pulse counter, reading stored in flash
 * [grundfos-upm3-pwm-monitor-esphome](https://github.com/HonzaZerak/grundfos-upm3-pwm-monitor-esphome) – Grundfos UPM3 circulation pump monitor (PWM feedback)
 * [wattrouter-eco-usb-reader](https://github.com/HonzaZerak/wattrouter-eco-usb-reader) – WATTrouter ECO – USB read-only reader
