@@ -14,6 +14,9 @@ No soldering, no ESP, the Tigo system keeps working normally (the converter only
   (uses [taptap](https://github.com/willglynn/taptap) by Will Glynn)
 * MQTT broker (Mosquitto add-on)
 
+![Entities in Home Assistant](docs/ha-entities.png)
+*What you get in Home Assistant – real entities from my installation (entity names in Czech).*
+
 ## Wiring
 Connect the converter **in parallel** to the RS485 lines going from the CCA to the TAP (gateway):
 
@@ -99,7 +102,7 @@ others report (a typical sign of a shaded, dirty or failing panel / optimizer).
 * [wattrouter-eco-usb-reader](https://github.com/HonzaZerak/wattrouter-eco-usb-reader) – WATTrouter ECO – USB read-only reader
 * [well-level-modbus-esphome](https://github.com/HonzaZerak/well-level-modbus-esphome) – Well water level & volume (RS485 Modbus)
 * [robot-vacuum-door-servo-esphome](https://github.com/HonzaZerak/robot-vacuum-door-servo-esphome) – Servo door for a robot vacuum house
-* [electricity-water-meter-esphome](https://github.com/HonzaZerak/electricity-water-meter-esphome) – Smart electricity meter (DLMS RS485) + water meter
+* [electricity-meter-dlms-esphome](https://github.com/HonzaZerak/electricity-meter-dlms-esphome) – Smart electricity meter EG.D (DLMS RS485, RJ-12)
 
 * [bosch-oven-dbus-esphome](https://github.com/HonzaZerak/bosch-oven-dbus-esphome) – Bosch Serie 8 oven without Home Connect – BSH D-Bus 2 decoded
 
