@@ -15,7 +15,7 @@ No soldering, no ESP, the Tigo system keeps working normally (the converter only
 * MQTT broker (Mosquitto add-on)
 
 ![Entities in Home Assistant](docs/ha-entities.png)
-*What you get in Home Assistant – real entities from my installation (entity names in Czech).*
+*What you get in Home Assistant – real entities and values from my installation.*
 
 ## Wiring
 Connect the converter **in parallel** to the RS485 lines going from the CCA to the TAP (gateway):
@@ -111,7 +111,3 @@ others report (a typical sign of a shaded, dirty or failing panel / optimizer).
 ## License
 
 MIT – see [LICENSE](LICENSE).
-
----
-### 🇨🇿 Česky
-Data z každého optimizéru Tigo (výkon, napětí, proud, teplota) do Home Assistantu bez cloudu: převodník USR-DR134 pasivně poslouchá RS485 mezi CCA a TAP, doplněk TapTap posílá data přes MQTT. Bez pájení a bez ESP.
